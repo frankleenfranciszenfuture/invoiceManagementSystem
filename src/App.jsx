@@ -33,7 +33,7 @@ import EditCustomer from "./module/customer/pages/EditCustomer";
 // PRODUCTS / ITEMS
 // =====================================================
 
-import ProductDashboard from "./module/items/pages/productDashboard";
+import ProductDashboard from "./module/items/pages/ProductDashboard";
 import ProductTable from "./module/items/pages/ProductTable";
 import ProductOverViewDashboard from "./module/items/overviewCard/ProductOverViewDashboard";
 import ProductCreate from "./module/items/pages/ProductCreate";
@@ -67,7 +67,7 @@ import ServiceInvoice from "./module/invoices/pages/ServiceInvoice";
 // =====================================================
 
 import RoleDashboard from "./module/role/pages/RoleDashboard";
-import RoleOverViewCardDashboard from "./module/role/overViewCard/roleOverViewCardDashboard";
+import RoleOverViewCardDashboard from "./module/role/overViewCard/RoleOverViewCardDashboard";
 
 // =====================================================
 // USER

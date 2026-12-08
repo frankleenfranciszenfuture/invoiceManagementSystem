@@ -35,7 +35,7 @@ import {
 
 import InvoiceSkeleton from "../../../common/loader/InvoiceSkeleton";
 
-import SalesPersonOverview from "../pages/SalesPersonOverview";
+import SalesPersonOverview from "./SalesPersonOverView";
 
 /* =========================================================
    CONSTANTS

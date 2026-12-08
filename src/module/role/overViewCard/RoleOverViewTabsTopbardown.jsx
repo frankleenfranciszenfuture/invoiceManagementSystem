@@ -4,7 +4,7 @@ import {
     useSelector,
 } from "react-redux";
 
-import RoleDashboardTabView from "../overviewCard/tabs/RoleDashboardTabView";
+import RoleDashboardTabView from "./tabs/RoleDashboardTabView";
 // import RoleUsersTabView from "../overviewCard/tabs/RoleUsersTabView";
 // import RolePermissionsTabView from "../overviewCard/tabs/RolePermissionsTabView";
 // import RoleRecentUpdatesTabView from "../overviewCard/tabs/RoleRecentUpdatesTabView";

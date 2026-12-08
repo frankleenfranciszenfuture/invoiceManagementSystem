@@ -1,6 +1,6 @@
 
 import React from "react";
-import ProfessionalInvoiceLayout from "../template/ProfessionalInvoiceLayout";
+import ProfessionalInvoiceLayout from "./ProfessionalInvoiceLayout";
 
 export default function InvoiceTemplate4(props) {
     return (

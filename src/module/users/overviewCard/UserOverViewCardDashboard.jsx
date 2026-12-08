@@ -13,10 +13,10 @@ import {
 } from "../thunks/userThunks";
 
 import UserOverviewTabTopbar
-    from "../overViewCard/UserOverviewTabTopbar";
+    from "./UserOverviewTabTopbar";
 
 import UserOverViewTabsTopbardown
-    from "../overViewCard/UserOverViewTabsTopbardown";
+    from "./UserOverViewTabsTopbardown";
 
 export default function UserOverViewCardDashboard() {
 
