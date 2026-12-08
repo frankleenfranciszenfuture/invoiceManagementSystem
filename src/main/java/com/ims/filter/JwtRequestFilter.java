@@ -39,12 +39,12 @@ public class JwtRequestFilter extends OncePerRequestFilter {
      * can determine whether the JWT cookie is valid.
      */
     @Override
-    protected boolean shouldNotFilter(
-            HttpServletRequest request) {
+    protected boolean shouldNotFilter(HttpServletRequest request) {
 
         String path = request.getServletPath();
 
-        return path.equals("/login")
+        return path.equals("/auth/login")
+                || path.equals("/login")
                 || path.equals("/register")
                 || path.equals("/send-reset-otp")
                 || path.equals("/reset-password")

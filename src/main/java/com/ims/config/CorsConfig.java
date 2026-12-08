@@ -19,6 +19,7 @@ public class CorsConfig {
 
         config.setAllowedOrigins(List.of(
                 "http://localhost:5173",
+                "http://localhost:3000",
                 "http://textile-pos.zenfuture.in",
                 "https://textile-pos.zenfuture.in",
                 "https://ims.zenfuture.in"
